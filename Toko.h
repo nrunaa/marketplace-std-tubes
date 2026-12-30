@@ -119,6 +119,14 @@ void printToko(adrToko T);
 
 /*
 I.S. : List L terdefinisi (boleh kosong)
+F.S. : Jika L tidak kosong, seluruh toko ditampilkan (ID, nama, kota, rating,
+       dan jumlah produk) beserta jumlah toko. Jika L kosong, ditampilkan
+       pesan "Belum ada toko"
+*/
+void tampilSemuaToko(listToko L);
+
+/*
+I.S. : List L terdefinisi (boleh kosong)
 F.S. : Mengembalikan jumlah toko yang ada di dalam list L
 */
 int nbToko(listToko L);
