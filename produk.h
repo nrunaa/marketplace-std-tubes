@@ -50,7 +50,6 @@ F.S. : Mengembalikan alamat elemen produk baru yang berisi info X,
 */
 adrProduk createElmProduk(infotypeProduk X);
 
-// ---------- CREATE ----------
 /*
 I.S. : List LP terdefinisi (boleh kosong), P adalah elemen produk hasil alokasi
 F.S. : Elemen P menjadi elemen pertama pada list LP
