@@ -194,6 +194,29 @@ void printToko(adrToko T) {
 
 /*
 I.S. : List L terdefinisi (boleh kosong)
+F.S. : Jika L tidak kosong, seluruh toko ditampilkan (ID, nama, kota, rating,
+       dan jumlah produk) beserta jumlah toko. Jika L kosong, ditampilkan
+       pesan "Belum ada toko"
+*/
+void tampilSemuaToko(listToko L) {
+    if (isEmptyToko(L)) {
+        cout << "Belum ada toko" << endl;
+    } else {
+        cout << "DAFTAR TOKO" << endl;
+        cout << "ID Toko | Nama Toko | Kota | Rating | Jumlah Produk" << endl;
+        cout << "-----------------------------------------------------" << endl;
+        adrToko T = L.first;
+        while (T != nullptr) {
+            cout << T->info.idToko << " | " << T->info.nama << " | " << T->info.kota << " | " << T->info.rating << " | " << nbProduk(T->lProduk) << endl;
+            T = T->next;
+        }
+        cout << "-----------------------------------------------------" << endl;
+        cout << "Jumlah toko: " << nbToko(L) << endl;
+    }
+}
+
+/*
+I.S. : List L terdefinisi (boleh kosong)
 F.S. : Mengembalikan jumlah toko yang ada di dalam list L
 */
 int nbToko(listToko L) {
