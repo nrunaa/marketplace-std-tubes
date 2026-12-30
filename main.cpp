@@ -18,18 +18,19 @@ int main() {
         cout << "1. Tambah toko" << endl;
         cout << "2. Ubah data toko" << endl;
         cout << "3. Hapus toko beserta produknya" << endl;
-        cout << "4. Tampilkan satu toko dan jumlah produknya" << endl;
-        cout << "5. Tambah produk ke toko" << endl;
-        cout << "6. Ubah data produk" << endl;
-        cout << "7. Hapus produk dari toko" << endl;
-        cout << "8. Cari produk berdasarkan nama" << endl;
-        cout << "9. Tampilkan semua produk (urut harga)" << endl;
-        cout << "10. Cari produk dalam rentang harga" << endl;
-        cout << "11. Produk termurah dan termahal" << endl;
-        cout << "12. Toko dengan total nilai stok tertinggi" << endl;
-        cout << "13. Hapus produk stok 0 dari toko" << endl;
-        cout << "14. Rekomendasi produk sekategori harga terdekat" << endl;
-        cout << "15. Statistik rata-rata harga per kategori" << endl;
+        cout << "4. Tampilkan semua toko" << endl;
+        cout << "5. Tampilkan satu toko dan jumlah produknya" << endl;
+        cout << "6. Tambah produk ke toko" << endl;
+        cout << "7. Ubah data produk" << endl;
+        cout << "8. Hapus produk dari toko" << endl;
+        cout << "9. Cari produk berdasarkan nama" << endl;
+        cout << "10. Tampilkan semua produk (urut harga)" << endl;
+        cout << "11. Cari produk dalam rentang harga" << endl;
+        cout << "12. Produk termurah dan termahal" << endl;
+        cout << "13. Toko dengan total nilai stok tertinggi" << endl;
+        cout << "14. Hapus produk stok 0 dari toko" << endl;
+        cout << "15. Rekomendasi produk sekategori harga terdekat" << endl;
+        cout << "16. Statistik rata-rata harga per kategori" << endl;
         cout << "0. Keluar" << endl;
         cout << "Pilih menu: ";
         cin >> pilihan;
@@ -100,6 +101,8 @@ int main() {
                 T = nullptr;
             }
         } else if (pilihan == 4) {
+            tampilSemuaToko(L);
+        } else if (pilihan == 5) {
             string id;
             cout << "ID toko : ";
             cin >> id;
@@ -119,7 +122,7 @@ int main() {
                 cout << "-------------------------------------------------------------------------" << endl;
                 cout << "Jumlah produk: " << nbProduk(T->lProduk) << endl;
             }
-        } else if (pilihan == 5) {
+        } else if (pilihan == 6) {
             string id;
             cout << "ID toko : ";
             cin >> id;
@@ -145,7 +148,7 @@ int main() {
                     tambahProdukKeToko(T->lProduk, T->info.idToko, T->info.nama, p, root);
                 }
             }
-        } else if (pilihan == 6) {
+        } else if (pilihan == 7) {
             string kode;
             adrToko T;
             cout << "Kode produk : ";
@@ -179,7 +182,7 @@ int main() {
                     cout << "Data produk berhasil diubah" << endl;
                 }
             }
-        } else if (pilihan == 7) {
+        } else if (pilihan == 8) {
             string id;
             cout << "ID toko : ";
             cin >> id;
@@ -200,7 +203,7 @@ int main() {
                     P = nullptr;
                 }
             }
-        } else if (pilihan == 8) {
+        } else if (pilihan == 9) {
             string nama;
             cout << "Nama produk : ";
             cin >> nama;
@@ -227,7 +230,7 @@ int main() {
                 cout << "-------------------------------------------------------------------------" << endl;
                 cout << "Ditemukan " << n << " produk" << endl;
             }
-        } else if (pilihan == 9) {
+        } else if (pilihan == 10) {
             if (isEmpty(root)) {
                 cout << "Tree masih kosong" << endl;
             } else {
@@ -238,7 +241,7 @@ int main() {
                 cout << "-------------------------------------------------------------------------" << endl;
                 cout << "Banyak toko: " << nbToko(L) << " | Banyak produk: " << countNodes(root) << endl;
             }
-        } else if (pilihan == 10) {
+        } else if (pilihan == 11) {
             int hMin;
             int hMax;
             cout << "Harga minimum : ";
@@ -246,11 +249,11 @@ int main() {
             cout << "Harga maksimum : ";
             cin >> hMax;
             tampilProdukRentangHarga(root, hMin, hMax);
-        } else if (pilihan == 11) {
-            tampilProdukMinMax(root);
         } else if (pilihan == 12) {
-            tampilTokoNilaiStokTertinggi(L);
+            tampilProdukMinMax(root);
         } else if (pilihan == 13) {
+            tampilTokoNilaiStokTertinggi(L);
+        } else if (pilihan == 14) {
             string id;
             cout << "ID toko : ";
             cin >> id;
@@ -260,7 +263,7 @@ int main() {
             } else {
                 hapusProdukStokNol(T->lProduk, T->info.nama, root);
             }
-        } else if (pilihan == 14) {
+        } else if (pilihan == 15) {
             string kategori;
             int harga;
             cout << "Kategori : ";
@@ -268,7 +271,7 @@ int main() {
             cout << "Harga yang diinginkan : ";
             cin >> harga;
             rekomendasiProduk(L, kategori, harga);
-        } else if (pilihan == 15) {
+        } else if (pilihan == 16) {
             statistikKategori(L);
         } else if (pilihan == 0) {
             cout << "Program selesai" << endl;
