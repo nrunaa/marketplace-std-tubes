@@ -25,7 +25,7 @@ struct listToko {
     adrToko last;
 };
 
-// ---------- primitif ----------
+
 /*
 I.S. : List L terdefinisi (boleh kosong maupun berisi)
 F.S. : Mengembalikan true jika list L kosong (first dan last = nullptr), selain itu false
@@ -45,7 +45,7 @@ F.S. : Mengembalikan alamat elemen toko baru yang berisi info X,
 */
 adrToko createElmToko(infotypeToko X);
 
-// ---------- CREATE ----------
+
 /*
 I.S. : List L terdefinisi (boleh kosong), T adalah elemen toko hasil alokasi
 F.S. : Elemen T menjadi elemen pertama pada list L
@@ -66,7 +66,7 @@ F.S. : Jika ID toko belum dipakai dan rating valid (0 - 5), toko baru ditambahka
 */
 void tambahToko(listToko &L, infotypeToko X);
 
-// ---------- DELETE ----------
+
 /*
 I.S. : List L terdefinisi (boleh kosong)
 F.S. : Jika L tidak kosong, elemen pertama dilepas dari list dan alamatnya disimpan
@@ -95,7 +95,7 @@ F.S. : Elemen T dilepas dari list L (di awal, di akhir, atau di tengah list)
 */
 void lepasToko(listToko &L, adrToko T);
 
-// ---------- READ ----------
+
 /*
 I.S. : List L terdefinisi (boleh kosong), idToko terdefinisi
 F.S. : Mengembalikan alamat toko dengan ID sama dengan idToko,
@@ -131,7 +131,7 @@ F.S. : Mengembalikan jumlah toko yang ada di dalam list L
 */
 int nbToko(listToko L);
 
-// ---------- UPDATE ----------
+
 /*
 I.S. : List L terdefinisi, idToko adalah ID toko yang akan diubah, X berisi data baru
 F.S. : Jika toko ditemukan dan rating valid (0 - 5), nama, kota, dan rating toko
@@ -140,7 +140,7 @@ F.S. : Jika toko ditemukan dan rating valid (0 - 5), nama, kota, dan rating toko
 */
 void ubahToko(listToko &L, string idToko, infotypeToko X);
 
-// ---------- fungsionalitas khusus 3 ----------
+
 /*
 I.S. : List L terdefinisi (boleh kosong)
 F.S. : Mengembalikan alamat toko dengan total nilai stok (harga x stok) tertinggi,
@@ -156,7 +156,7 @@ F.S. : Jika L tidak kosong, ditampilkan total nilai stok tiap toko beserta toko
 */
 void tampilTokoNilaiStokTertinggi(listToko L);
 
-// ---------- fungsionalitas opsional ----------
+
 /*
 I.S. : List L terdefinisi (boleh kosong), kategori dan harga acuan terdefinisi
 F.S. : Ditampilkan produk dengan kategori yang sama dan harga paling mendekati
