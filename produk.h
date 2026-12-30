@@ -30,7 +30,7 @@ struct listProduk {
 typedef struct Node *address;
 typedef address BinTree;
 
-// ---------- primitif ----------
+
 /*
 I.S. : List LP terdefinisi (boleh kosong maupun berisi)
 F.S. : Mengembalikan true jika list LP kosong (first dan last = nullptr), selain itu false
@@ -63,7 +63,6 @@ F.S. : Elemen P menjadi elemen terakhir pada list LP
 */
 void insertLastProduk(listProduk &LP, adrProduk P);
 
-// ---------- DELETE ----------
 /*
 I.S. : List LP terdefinisi (boleh kosong)
 F.S. : Jika LP tidak kosong, elemen pertama dilepas dari list dan alamatnya disimpan
@@ -92,7 +91,6 @@ F.S. : Elemen P dilepas dari list LP (di awal, di akhir, atau di tengah list)
 */
 void lepasProduk(listProduk &LP, adrProduk P);
 
-// ---------- READ ----------
 /*
 I.S. : List LP terdefinisi (boleh kosong), kode terdefinisi
 F.S. : Mengembalikan alamat produk dengan kode yang dicari,
@@ -106,14 +104,12 @@ F.S. : Mengembalikan jumlah produk yang ada di dalam list LP
 */
 int nbProduk(listProduk LP);
 
-// ---------- UPDATE ----------
 /*
 I.S. : P adalah elemen produk yang valid, X berisi data baru
 F.S. : Data produk pada P diubah sesuai X
 */
 void ubahProduk(adrProduk P, infotypeProduk X);
 
-// ---------- fungsi produk lainnya ----------
 /*
 I.S. : List LP terdefinisi (boleh kosong)
 F.S. : Mengembalikan total nilai stok (harga x stok) dari seluruh produk di LP,
